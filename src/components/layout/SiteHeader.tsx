@@ -153,7 +153,7 @@ export function SiteHeader() {
           <Link
             href="/"
             aria-label={siteConfig.name}
-            className="site-logo inline-flex items-center gap-1.5 rounded-md py-1 transition-opacity hover:opacity-90"
+            className="site-logo inline-flex min-h-[44px] items-center gap-1.5 rounded-md py-1 transition-opacity hover:opacity-90"
           >
             <Image
               src="/images/logo.svg"
@@ -164,10 +164,10 @@ export function SiteHeader() {
               className="h-7 w-auto shrink-0 sm:h-11"
             />
             <span className="flex flex-col justify-center leading-none">
-              <span className="font-logo text-[13px] font-extrabold uppercase tracking-[0.06em] text-spruce-900 sm:text-[19px]">
+              <span className="font-logo text-[0.8125rem] font-extrabold uppercase tracking-[0.06em] text-spruce-900 sm:text-[1.1875rem]">
                 BASHO VALLEY
               </span>
-              <span className="mt-0.5 font-logo text-[8px] font-bold uppercase tracking-[0.16em] text-slate-500 sm:mt-1 sm:text-[10px]">
+              <span className="mt-0.5 font-logo text-[0.625rem] font-bold uppercase tracking-[0.14em] text-slate-500 sm:mt-1 sm:text-[0.6875rem]">
                 EDUCATION FOUNDATION
               </span>
             </span>
@@ -210,7 +210,7 @@ export function SiteHeader() {
                         href={item.href}
                         onClick={handleNavClick}
                         aria-current={isActive ? "page" : undefined}
-                        className={`nav-link type-nav relative block rounded-md px-3 py-2 transition-colors hover:bg-surface-mist hover:text-spruce-900 ${
+                        className={`nav-link type-nav relative inline-flex min-h-[44px] w-full items-center rounded-md px-3 py-2 transition-colors hover:bg-surface-mist hover:text-spruce-900 sm:w-auto ${
                           isActive
                             ? "font-semibold text-spruce-900 underline decoration-spruce-900 decoration-2 underline-offset-8"
                             : "text-text-body"
@@ -226,7 +226,7 @@ export function SiteHeader() {
 
             <Link
               href="/support"
-              className="header-cta type-btn inline-flex items-center justify-center rounded-full bg-saffron-600 px-6 py-2.5 text-surface-white transition-colors hover:bg-saffron-700"
+              className="header-cta type-btn inline-flex min-h-[44px] items-center justify-center rounded-full bg-saffron-600 px-6 py-2.5 text-surface-white transition-colors hover:bg-saffron-700"
             >
               Donate Now
             </Link>

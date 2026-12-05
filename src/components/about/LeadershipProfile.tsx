@@ -107,7 +107,7 @@ export function LeadershipProfile({ member }: LeadershipProfileProps) {
                   <dd className="min-w-0">
                     <a
                       href={`mailto:${member.contact.email}`}
-                      className="break-words font-medium text-spruce-900 underline decoration-spruce-800/45 underline-offset-4 transition-colors hover:text-spruce-950 hover:decoration-spruce-950"
+                      className="inline-flex min-h-[44px] items-center break-words font-medium text-spruce-900 underline decoration-spruce-800/45 underline-offset-4 transition-colors hover:text-spruce-950 hover:decoration-spruce-950"
                     >
                       {member.contact.email}
                     </a>
@@ -131,7 +131,7 @@ export function LeadershipProfile({ member }: LeadershipProfileProps) {
                   <dd>
                     <a
                       href={`tel:${member.contact.phone.replace(/\s+/g, "")}`}
-                      className="font-medium text-spruce-900 transition-colors hover:text-spruce-950"
+                      className="inline-flex min-h-[44px] items-center font-medium text-spruce-900 transition-colors hover:text-spruce-950"
                     >
                       {member.contact.phone}
                     </a>
@@ -159,7 +159,7 @@ export function LeadershipProfile({ member }: LeadershipProfileProps) {
                       href={member.contact.linkedIn}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-medium text-spruce-900 underline decoration-spruce-800/45 underline-offset-4 transition-colors hover:text-spruce-950 hover:decoration-spruce-950"
+                      className="inline-flex min-h-[44px] items-center font-medium text-spruce-900 underline decoration-spruce-800/45 underline-offset-4 transition-colors hover:text-spruce-950 hover:decoration-spruce-950"
                     >
                       LinkedIn Profile
                     </a>

@@ -78,7 +78,7 @@ export default function ProgramPage() {
           </div>
 
           <div>
-            <p className="type-label text-saffron-600">
+            <p className="type-label text-saffron-800">
               Classroom Technology
             </p>
             <h2 className="type-section mt-2 text-spruce-950">
@@ -135,13 +135,13 @@ export default function ProgramPage() {
             <div className="flex flex-wrap gap-4 lg:justify-end">
               <Link
                 href="/support"
-                className="type-btn inline-flex items-center justify-center rounded-full bg-saffron-600 px-8 py-3 text-surface-white transition-colors hover:bg-saffron-700"
+                className="type-btn inline-flex min-h-[44px] w-full items-center justify-center rounded-full bg-saffron-600 px-8 py-3 text-surface-white transition-colors hover:bg-saffron-700 sm:w-auto"
               >
                 Sponsor a Partner School
               </Link>
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center rounded-lg border border-surface-white/30 px-6 py-3 text-sm font-semibold text-surface-white transition-colors hover:bg-navy-900"
+                className="inline-flex min-h-[44px] w-full items-center justify-center rounded-lg border border-surface-white/30 px-6 py-3 text-sm font-semibold text-surface-white transition-colors hover:bg-navy-900 sm:w-auto"
               >
                 Partner With Us
               </Link>

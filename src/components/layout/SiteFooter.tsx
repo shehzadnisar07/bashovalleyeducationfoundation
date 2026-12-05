@@ -12,7 +12,7 @@ export function SiteFooter() {
             <Link
               href="/"
               aria-label={siteConfig.name}
-              className="inline-flex items-center gap-3"
+              className="inline-flex min-h-[44px] items-center gap-3"
             >
               <Image
                 src="/images/logo-white.svg"
@@ -29,35 +29,38 @@ export function SiteFooter() {
               {siteConfig.contact.address}
             </p>
             <div className="space-y-1 text-sm text-surface-white/85">
-              <p>
+              <p className="flex flex-wrap items-center gap-x-1.5">
                 <strong className="font-semibold text-surface-white">
                   General Inquiries:
-                </strong>{" "}
+                </strong>
                 <a
                   href={`mailto:${siteConfig.contact.email}`}
-                  className="underline decoration-surface-white/40 underline-offset-4 transition-colors hover:text-saffron-100"
+                  className="inline-flex min-h-[44px] items-center break-words underline decoration-surface-white/40 underline-offset-4 transition-colors hover:text-saffron-100"
                 >
                   {siteConfig.contact.email}
                 </a>
               </p>
-              <p>
+              <div className="flex flex-wrap items-center gap-x-2">
                 <strong className="font-semibold text-surface-white">
                   CEO ({siteConfig.ceo.name}):
-                </strong>{" "}
+                </strong>
                 <a
                   href={`mailto:${siteConfig.ceo.email}`}
-                  className="underline decoration-surface-white/40 underline-offset-4 transition-colors hover:text-saffron-100"
+                  className="inline-flex min-h-[44px] items-center break-words underline decoration-surface-white/40 underline-offset-4 transition-colors hover:text-saffron-100"
                 >
                   {siteConfig.ceo.email}
-                </a>{" "}
-                &bull; WhatsApp / Phone:{" "}
-                <a
-                  href="tel:+923417888621"
-                  className="underline decoration-surface-white/40 underline-offset-4 transition-colors hover:text-saffron-100"
-                >
-                  {siteConfig.ceo.phone}
                 </a>
-              </p>
+                <span aria-hidden="true" className="hidden sm:inline">&bull;</span>
+                <span className="flex flex-wrap items-center gap-x-1.5">
+                  <span>WhatsApp / Phone:</span>
+                  <a
+                    href="tel:+923417888621"
+                    className="inline-flex min-h-[44px] items-center underline decoration-surface-white/40 underline-offset-4 transition-colors hover:text-saffron-100"
+                  >
+                    {siteConfig.ceo.phone}
+                  </a>
+                </span>
+              </div>
             </div>
           </div>
 
@@ -76,27 +79,27 @@ export function SiteFooter() {
               <h2 className="type-label font-semibold text-surface-white">
                 About Us
               </h2>
-              <ul className="mt-4 space-y-2.5 text-sm text-surface-white/80">
+              <ul className="mt-3 space-y-0.5 text-sm text-surface-white/80">
                 <li>
-                  <Link href="/about" className="hover:text-surface-white">
+                  <Link href="/about" className="inline-flex min-h-[44px] items-center hover:text-surface-white">
                     Vision, Mission &amp; Story
                   </Link>
                 </li>
                 <li>
                   <Link
                     href="/about#leadership"
-                    className="hover:text-surface-white"
+                    className="inline-flex min-h-[44px] items-center hover:text-surface-white"
                   >
                     Leadership &amp; Trustees
                   </Link>
                 </li>
                 <li>
-                  <Link href="/gallery" className="hover:text-surface-white">
+                  <Link href="/gallery" className="inline-flex min-h-[44px] items-center hover:text-surface-white">
                     Field Photo Gallery
                   </Link>
                 </li>
                 <li>
-                  <Link href="/contact" className="hover:text-surface-white">
+                  <Link href="/contact" className="inline-flex min-h-[44px] items-center hover:text-surface-white">
                     Contact Us
                   </Link>
                 </li>
@@ -107,24 +110,24 @@ export function SiteFooter() {
               <h2 className="type-label font-semibold text-surface-white">
                 What We Do
               </h2>
-              <ul className="mt-4 space-y-2.5 text-sm text-surface-white/80">
+              <ul className="mt-3 space-y-0.5 text-sm text-surface-white/80">
                 <li>
-                  <Link href="/program" className="hover:text-surface-white">
+                  <Link href="/program" className="inline-flex min-h-[44px] items-center hover:text-surface-white">
                     School-Partnership Program
                   </Link>
                 </li>
                 <li>
-                  <Link href="/program" className="hover:text-surface-white">
+                  <Link href="/program" className="inline-flex min-h-[44px] items-center hover:text-surface-white">
                     Three-Teacher STEM Team
                   </Link>
                 </li>
                 <li>
-                  <Link href="/program" className="hover:text-surface-white">
+                  <Link href="/program" className="inline-flex min-h-[44px] items-center hover:text-surface-white">
                     Offline Digital Classrooms
                   </Link>
                 </li>
                 <li>
-                  <Link href="/program" className="hover:text-surface-white">
+                  <Link href="/program" className="inline-flex min-h-[44px] items-center hover:text-surface-white">
                     17-Village Expansion
                   </Link>
                 </li>
@@ -135,19 +138,19 @@ export function SiteFooter() {
               <h2 className="type-label font-semibold text-surface-white">
                 Support &amp; Impact
               </h2>
-              <ul className="mt-4 space-y-2.5 text-sm text-surface-white/80">
+              <ul className="mt-3 space-y-0.5 text-sm text-surface-white/80">
                 <li>
-                  <Link href="/support" className="hover:text-surface-white">
+                  <Link href="/support" className="inline-flex min-h-[44px] items-center hover:text-surface-white">
                     Donate Now
                   </Link>
                 </li>
                 <li>
-                  <Link href="/support" className="hover:text-surface-white">
+                  <Link href="/support" className="inline-flex min-h-[44px] items-center hover:text-surface-white">
                     Sponsor a Classroom Kit
                   </Link>
                 </li>
                 <li>
-                  <Link href="/about" className="hover:text-surface-white">
+                  <Link href="/about" className="inline-flex min-h-[44px] items-center hover:text-surface-white">
                     Basho Valley Footprint
                   </Link>
                 </li>

@@ -154,7 +154,7 @@ export function PhotoGallery() {
                   setSelectedIndex(null);
                 }}
                 aria-pressed={isSelected}
-                className={`type-label shrink-0 rounded-md px-3.5 py-2.5 transition-colors ${
+                className={`type-label inline-flex min-h-[44px] shrink-0 items-center rounded-md px-3.5 py-2.5 transition-colors ${
                   isSelected
                     ? "bg-spruce-950 text-surface-white"
                     : "border border-border-subtle bg-surface-white text-text-body hover:border-spruce-900/40 hover:text-spruce-950"
@@ -261,7 +261,7 @@ export function PhotoGallery() {
                 <button
                   type="button"
                   onClick={showPrevious}
-                  className="type-btn inline-flex min-h-10 items-center gap-1.5 rounded-md border border-surface-white/20 px-3.5 py-1.5 text-surface-white transition-colors hover:bg-spruce-900"
+                  className="type-btn inline-flex min-h-11 items-center gap-1.5 rounded-md border border-surface-white/20 px-3.5 py-1.5 text-surface-white transition-colors hover:bg-spruce-900"
                 >
                   <ChevronLeftIcon className="h-4 w-4" />
                   <span>Previous</span>
@@ -269,7 +269,7 @@ export function PhotoGallery() {
                 <button
                   type="button"
                   onClick={showNext}
-                  className="type-btn inline-flex min-h-10 items-center gap-1.5 rounded-md bg-saffron-600 px-3.5 py-1.5 text-surface-white transition-colors hover:bg-saffron-700"
+                  className="type-btn inline-flex min-h-11 items-center gap-1.5 rounded-md bg-saffron-600 px-3.5 py-1.5 text-surface-white transition-colors hover:bg-saffron-700"
                 >
                   <span>Next</span>
                   <ChevronRightIcon className="h-4 w-4" />

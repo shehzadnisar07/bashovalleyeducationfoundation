@@ -107,7 +107,7 @@ export default function Home() {
             <div className="pt-2">
               <Link
                 href="/about"
-                className="type-btn inline-flex items-center justify-center rounded-full border border-spruce-900 px-7 py-3 text-spruce-900 transition-colors hover:bg-spruce-900 hover:text-surface-white"
+                className="type-btn inline-flex min-h-[44px] items-center justify-center rounded-full border border-spruce-900 px-7 py-3 text-spruce-900 transition-colors hover:bg-spruce-900 hover:text-surface-white"
               >
                 Read Our Story
               </Link>
@@ -278,7 +278,7 @@ export default function Home() {
                 <div className="mt-6">
                   <Link
                     href={card.href}
-                    className={`type-btn inline-flex items-center justify-center rounded-full px-8 py-2.5 text-surface-white transition-colors ${
+                    className={`type-btn inline-flex min-h-[44px] items-center justify-center rounded-full px-8 py-2.5 text-surface-white transition-colors ${
                       card.variant === "accent"
                         ? "bg-saffron-600 hover:bg-saffron-700"
                         : "bg-spruce-900 hover:bg-spruce-950"

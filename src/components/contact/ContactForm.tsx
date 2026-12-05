@@ -227,7 +227,7 @@ export function ContactForm() {
         <div className="mt-6 flex flex-wrap gap-3">
           <a
             href={`mailto:${siteConfig.contact.email}?subject=${mailtoSubject}&body=${mailtoBody}`}
-            className="type-btn inline-flex items-center justify-center gap-2 rounded-md bg-spruce-950 px-5 py-2.5 text-surface-white transition-colors hover:bg-spruce-900"
+            className="type-btn inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md bg-spruce-950 px-5 py-2.5 text-surface-white transition-colors hover:bg-spruce-900"
           >
             <MailIcon className="h-4 w-4" />
             <span>Open draft in email app</span>
@@ -235,7 +235,7 @@ export function ContactForm() {
           <button
             type="button"
             onClick={() => setSubmitted(null)}
-            className="type-btn inline-flex items-center justify-center rounded-md border border-border-subtle bg-surface-white px-5 py-2.5 text-spruce-950 transition-colors hover:bg-surface-mist"
+            className="type-btn inline-flex min-h-[44px] items-center justify-center rounded-md border border-border-subtle bg-surface-white px-5 py-2.5 text-spruce-950 transition-colors hover:bg-surface-mist"
           >
             Prepare another inquiry
           </button>
@@ -278,7 +278,7 @@ export function ContactForm() {
             minLength={2}
             autoComplete="name"
             data-error="contact-name-error"
-            className="form-control mt-1.5 block w-full rounded-md border border-border-subtle bg-surface-mist/40 px-3.5 py-2.5 text-base text-spruce-950 transition-colors focus:border-spruce-950 focus:bg-surface-white sm:text-sm"
+            className="form-control mt-1.5 block min-h-[44px] w-full rounded-md border border-border-subtle bg-surface-mist/40 px-3.5 py-2.5 text-base text-spruce-950 transition-colors focus:border-spruce-950 focus:bg-surface-white sm:text-sm"
             placeholder="Your full name"
           />
           <div id="contact-name-error" className="field-error-msg">
@@ -300,7 +300,7 @@ export function ContactForm() {
             required
             autoComplete="email"
             data-error="contact-email-error"
-            className="form-control mt-1.5 block w-full rounded-md border border-border-subtle bg-surface-mist/40 px-3.5 py-2.5 text-base text-spruce-950 transition-colors focus:border-spruce-950 focus:bg-surface-white sm:text-sm"
+            className="form-control mt-1.5 block min-h-[44px] w-full rounded-md border border-border-subtle bg-surface-mist/40 px-3.5 py-2.5 text-base text-spruce-950 transition-colors focus:border-spruce-950 focus:bg-surface-white sm:text-sm"
             placeholder="you@example.com"
           />
           <div id="contact-email-error" className="field-error-msg">
@@ -323,7 +323,7 @@ export function ContactForm() {
             name="organization"
             type="text"
             autoComplete="organization"
-            className="form-control mt-1.5 block w-full rounded-md border border-border-subtle bg-surface-mist/40 px-3.5 py-2.5 text-base text-spruce-950 transition-colors focus:border-spruce-950 focus:bg-surface-white sm:text-sm"
+            className="form-control mt-1.5 block min-h-[44px] w-full rounded-md border border-border-subtle bg-surface-mist/40 px-3.5 py-2.5 text-base text-spruce-950 transition-colors focus:border-spruce-950 focus:bg-surface-white sm:text-sm"
             placeholder="Foundation, school, or group"
           />
         </div>
@@ -340,7 +340,7 @@ export function ContactForm() {
             name="topic"
             value={selectedTopic}
             onChange={(e) => setUserSelectedTopic(e.target.value)}
-            className="form-control mt-1.5 block w-full rounded-md border border-border-subtle bg-surface-mist/40 px-3.5 py-2.5 text-base text-spruce-950 transition-colors focus:border-spruce-950 focus:bg-surface-white sm:text-sm"
+            className="form-control mt-1.5 block min-h-[44px] w-full rounded-md border border-border-subtle bg-surface-mist/40 px-3.5 py-2.5 text-base text-spruce-950 transition-colors focus:border-spruce-950 focus:bg-surface-white sm:text-sm"
           >
             {INQUIRY_TOPICS.map((topic) => (
               <option key={topic} value={topic}>
@@ -365,7 +365,7 @@ export function ContactForm() {
           required
           minLength={10}
           data-error="contact-message-error"
-          className="form-control mt-1.5 block w-full rounded-md border border-border-subtle bg-surface-mist/40 px-3.5 py-2.5 text-base text-spruce-950 transition-colors focus:border-spruce-950 focus:bg-surface-white sm:text-sm"
+          className="form-control mt-1.5 block min-h-[44px] w-full rounded-md border border-border-subtle bg-surface-mist/40 px-3.5 py-2.5 text-base text-spruce-950 transition-colors focus:border-spruce-950 focus:bg-surface-white sm:text-sm"
           placeholder="Share how you would like to support or partner with Basho Valley Education Foundation..."
         />
         <div id="contact-message-error" className="field-error-msg">
@@ -380,7 +380,7 @@ export function ContactForm() {
         </p>
         <button
           type="submit"
-          className="type-btn inline-flex w-full items-center justify-center gap-2 rounded-md bg-spruce-950 px-6 py-3 text-surface-white transition-colors hover:bg-spruce-900 sm:w-auto"
+          className="type-btn inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-md bg-spruce-950 px-6 py-3 text-surface-white transition-colors hover:bg-spruce-900 sm:w-auto"
         >
           <span>Prepare inquiry draft</span>
           <ArrowRightIcon className="h-4 w-4" />

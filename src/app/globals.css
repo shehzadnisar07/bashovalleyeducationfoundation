@@ -5,6 +5,7 @@
   --color-spruce-950: #0B233D;
   --color-spruce-900: #12355B;
   --color-spruce-800: #1C4B7D;
+  --color-saffron-800: #8A5008;
   --color-saffron-700: #B5701B;
   --color-saffron-600: #D4882A;
   --color-saffron-100: #FCF3E6;
@@ -53,9 +54,15 @@ body {
   background-color: var(--color-surface-white);
   color: var(--color-text-body);
   font-family: var(--font-sans);
-  font-size: 1rem;
+  font-size: clamp(1rem, 0.96rem + 0.15vw, 1.0625rem);
   font-weight: 400;
   line-height: 1.7;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+
+:where(a, code) {
+  overflow-wrap: anywhere;
 }
 
 h1, h2, h3, h4, .font-serif, .font-heading {
@@ -101,11 +108,7 @@ h1, h2, h3, h4, .font-serif, .font-heading {
   text-wrap: balance;
 }
 
-.type-html {
-  scroll-padding-top: 6rem;
-}
-
-body {
+.type-body {
   font-family: var(--font-sans);
   font-size: clamp(1rem, 0.96rem + 0.15vw, 1.0625rem);
   font-weight: 400;
@@ -292,6 +295,9 @@ body {
 
 /* Comfortable touch targets inside mobile popover navigation */
 .site-header:not(.is-wide) .nav-link {
+  display: flex;
+  align-items: center;
+  min-block-size: 2.75rem;
   padding-block: 0.75rem;
   padding-inline: 1rem;
   font-size: 0.9375rem;

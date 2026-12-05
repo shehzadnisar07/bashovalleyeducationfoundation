@@ -71,7 +71,7 @@ export default function ContactPage() {
                   <dd className="mt-1">
                     <a
                       href={`mailto:${siteConfig.ceo.email}`}
-                      className="font-medium text-spruce-900 underline decoration-saffron-600/60 underline-offset-4 hover:text-saffron-700"
+                      className="inline-flex min-h-[44px] items-center break-words font-medium text-spruce-900 underline decoration-saffron-600/60 underline-offset-4 hover:text-saffron-700"
                     >
                       {siteConfig.ceo.email}
                     </a>
@@ -84,7 +84,7 @@ export default function ContactPage() {
                   <dd className="mt-1">
                     <a
                       href={`mailto:${siteConfig.contact.email}`}
-                      className="break-words font-medium text-spruce-900 underline decoration-saffron-600/60 underline-offset-4 hover:text-saffron-700"
+                      className="inline-flex min-h-[44px] items-center break-words font-medium text-spruce-900 underline decoration-saffron-600/60 underline-offset-4 hover:text-saffron-700"
                     >
                       {siteConfig.contact.email}
                     </a>
@@ -97,7 +97,7 @@ export default function ContactPage() {
                   <dd className="mt-1 font-medium text-text-body">
                     <a
                       href="tel:+923417888621"
-                      className="hover:text-spruce-900"
+                      className="inline-flex min-h-[44px] items-center hover:text-spruce-900"
                     >
                       {siteConfig.contact.phone}
                     </a>

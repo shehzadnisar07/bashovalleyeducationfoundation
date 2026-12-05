@@ -260,13 +260,13 @@ export default function AboutPage() {
           <div className="mt-12 flex flex-wrap justify-center gap-4">
             <Link
               href="/program"
-              className="type-btn inline-flex items-center justify-center rounded-full border border-spruce-900 px-8 py-3 text-spruce-900 transition-colors hover:bg-spruce-900 hover:text-surface-white"
+              className="type-btn inline-flex min-h-[44px] w-full items-center justify-center rounded-full border border-spruce-900 px-8 py-3 text-spruce-900 transition-colors hover:bg-spruce-900 hover:text-surface-white sm:w-auto"
             >
               Explore Our 9-Point Program
             </Link>
             <Link
               href="/support"
-              className="type-btn inline-flex items-center justify-center rounded-full bg-saffron-600 px-8 py-3 text-surface-white transition-colors hover:bg-saffron-700"
+              className="type-btn inline-flex min-h-[44px] w-full items-center justify-center rounded-full bg-saffron-600 px-8 py-3 text-surface-white transition-colors hover:bg-saffron-700 sm:w-auto"
             >
               Partner &amp; Donate
             </Link>

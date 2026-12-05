@@ -36,8 +36,8 @@ export default function SupportPage() {
       <section className="bg-surface-white">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-2">
-            <article className="rounded-xl border border-border-subtle bg-surface-mist p-8">
-              <span className="type-label inline-flex items-center rounded-full bg-saffron-100 px-3 py-1 text-saffron-700">
+            <article className="rounded-xl border border-border-subtle bg-surface-mist p-5 sm:p-8">
+              <span className="type-label inline-flex items-center rounded-full bg-saffron-100 px-3 py-1 text-saffron-800">
                 Core Teaching Support
               </span>
               <h2 className="type-subsection mt-4 text-spruce-950">
@@ -55,8 +55,8 @@ export default function SupportPage() {
               </ul>
             </article>
 
-            <article className="rounded-xl border border-border-subtle bg-surface-mist p-8">
-              <span className="type-label inline-flex items-center rounded-full bg-saffron-100 px-3 py-1 text-saffron-700">
+            <article className="rounded-xl border border-border-subtle bg-surface-mist p-5 sm:p-8">
+              <span className="type-label inline-flex items-center rounded-full bg-saffron-100 px-3 py-1 text-saffron-800">
                 Classroom Technology
               </span>
               <h2 className="type-subsection mt-4 text-spruce-950">
@@ -79,8 +79,8 @@ export default function SupportPage() {
       {/* Donation / Bank Transfer Details (Config-Driven) */}
       <section className="border-t border-border-subtle bg-surface-mist">
         <div className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
-          <div className="rounded-xl border border-border-subtle bg-surface-white p-8 shadow-xs">
-            <p className="type-label text-saffron-600">
+          <div className="rounded-xl border border-border-subtle bg-surface-white p-5 shadow-xs sm:p-8">
+            <p className="type-label text-saffron-800">
               How to Donate
             </p>
             <h2 className="type-section mt-2 text-spruce-950">
@@ -120,13 +120,13 @@ export default function SupportPage() {
             <div className="mt-6 flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className="type-btn inline-flex items-center justify-center rounded-full bg-saffron-600 px-8 py-3 text-surface-white transition-colors hover:bg-saffron-700"
+                className="type-btn inline-flex min-h-[44px] w-full items-center justify-center rounded-full bg-saffron-600 px-8 py-3 text-center text-surface-white transition-colors hover:bg-saffron-700 sm:w-auto"
               >
                 Inquire About Sponsoring a School
               </Link>
               <a
                 href={`mailto:${siteConfig.ceo.email}`}
-                className="type-btn inline-flex items-center justify-center rounded-full border border-spruce-900 bg-surface-white px-6 py-3 text-center break-words text-spruce-900 transition-colors hover:bg-surface-mist"
+                className="type-btn inline-flex min-h-[44px] w-full items-center justify-center rounded-full border border-spruce-900 bg-surface-white px-6 py-3 text-center break-words text-spruce-900 transition-colors hover:bg-surface-mist sm:w-auto"
               >
                 Email CEO ({siteConfig.ceo.email})
               </a>

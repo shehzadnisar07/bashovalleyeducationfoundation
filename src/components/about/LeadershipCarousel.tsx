@@ -113,7 +113,7 @@ export function LeadershipCarousel({ members }: LeadershipCarouselProps) {
                 <button
                   type="button"
                   onClick={() => setSelectedMember(member)}
-                  className="group flex flex-col items-center focus:outline-none"
+                  className="group flex flex-col items-center rounded-xl p-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-500"
                 >
                   <div className="relative h-48 w-48 overflow-hidden rounded-full border-4 border-surface-mist bg-spruce-900 shadow-xs transition-transform duration-300 group-hover:scale-[1.02] sm:h-50 sm:w-50">
                     {member.image ? (
@@ -199,7 +199,7 @@ export function LeadershipCarousel({ members }: LeadershipCarouselProps) {
             setSelectedMember(null);
           }
         }}
-        className="m-auto max-h-[90dvh] w-[min(94vw,64rem)] overflow-y-auto rounded-2xl bg-transparent p-0 shadow-2xl"
+        className="m-auto max-h-[90dvh] w-[min(94dvw,64rem)] overflow-y-auto rounded-2xl bg-transparent p-0 shadow-2xl"
       >
         {selectedMember && (
           <div className="relative">
